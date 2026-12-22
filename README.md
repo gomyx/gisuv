@@ -1,6 +1,6 @@
 # gisuv
 
-gisuv handles timestamp stats for dates and durations with no configuration and no third-party packages.
+With a default limit of 4389 findings, gisuv runs timestamp stats checks on dates and durations and prints findings you can diff; it is plain TypeScript with no dependencies.
 
 gisuv - timestamp stats for dates and durations, in TypeScript
 
